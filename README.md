@@ -28,5 +28,9 @@ To run this project, you need to have Python and NumPy installed.
 3.  Run the main training script: `python main.py`
 
 ### Results & Performance
+The training process successfully demonstrates that the model is learning. As shown in the graph below, the loss consistently decreased over 5,000 epochs, indicating that the network's predictions are becoming more accurate.
 
-*(After you have completed the project and trained your model, you can add a section here. This is your chance to show the model's performance. For example, you can include a plot of the loss over time to show that your model is learning, or a table of its accuracy on a test set.)*
+The training finished with a final loss of 0.0401, which shows a high degree of accuracy for this classification problem.
+<img width="3000" height="1800" alt="loss_plot" src="https://github.com/user-attachments/assets/81aed302-3f24-4144-a2f5-567974a995c8" />
+
+
